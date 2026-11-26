@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://efanccyun.sbs/sitemap.xml

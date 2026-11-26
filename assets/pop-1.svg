@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" role="img" aria-label="全球高速专线节点拓扑插图">
+  <rect x="0" y="0" width="420" height="260" fill="#FFFDF5"/>
+  <!-- 装饰网格点 -->
+  <rect x="18" y="18" width="384" height="224" rx="8" fill="#FFE875" stroke="#111111" stroke-width="4"/>
+  <rect x="12" y="12" width="384" height="224" rx="8" fill="#FFFDF5" stroke="#111111" stroke-width="4"/>
+  <!-- 连线 -->
+  <line x1="88" y1="126" x2="206" y2="72" stroke="#111111" stroke-width="4"/>
+  <line x1="88" y1="126" x2="206" y2="178" stroke="#111111" stroke-width="4"/>
+  <line x1="206" y1="72" x2="328" y2="126" stroke="#111111" stroke-width="4"/>
+  <line x1="206" y1="178" x2="328" y2="126" stroke="#111111" stroke-width="4"/>
+  <line x1="206" y1="72" x2="206" y2="178" stroke="#111111" stroke-width="4" stroke-dasharray="8 6"/>
+  <!-- 左侧设备卡片 -->
+  <rect x="44" y="96" width="88" height="62" rx="6" fill="#111111"/>
+  <rect x="38" y="90" width="88" height="62" rx="6" fill="#C6F662" stroke="#111111" stroke-width="4"/>
+  <rect x="52" y="106" width="60" height="10" fill="#111111"/>
+  <rect x="52" y="124" width="42" height="10" fill="#3B5BFF" stroke="#111111" stroke-width="2"/>
+  <!-- 上方节点 -->
+  <circle cx="210" cy="76" r="28" fill="#111111"/>
+  <circle cx="206" cy="72" r="28" fill="#3B5BFF" stroke="#111111" stroke-width="4"/>
+  <polygon points="202,56 196,74 206,74 201,88 218,69 208,69" fill="#FFE875" stroke="#111111" stroke-width="2"/>
+  <!-- 下方节点 -->
+  <circle cx="210" cy="182" r="28" fill="#111111"/>
+  <circle cx="206" cy="178" r="28" fill="#FFE875" stroke="#111111" stroke-width="4"/>
+  <circle cx="206" cy="178" r="10" fill="#111111"/>
+  <!-- 右侧地球核心 -->
+  <circle cx="332" cy="130" r="36" fill="#111111"/>
+  <circle cx="328" cy="126" r="36" fill="#C6F662" stroke="#111111" stroke-width="4"/>
+  <ellipse cx="328" cy="126" rx="18" ry="34" fill="none" stroke="#111111" stroke-width="3"/>
+  <line x1="292" y1="126" x2="364" y2="126" stroke="#111111" stroke-width="3"/>
+  <line x1="298" y1="108" x2="358" y2="108" stroke="#111111" stroke-width="2.5"/>
+  <line x1="298" y1="144" x2="358" y2="144" stroke="#111111" stroke-width="2.5"/>
+  <!-- 底部标签块 -->
+  <rect x="128" y="204" width="164" height="24" rx="4" fill="#111111"/>
+  <text x="210" y="220" text-anchor="middle" fill="#C6F662" font-family="sans-serif" font-size="13" font-weight="900">专线高速直连 · 低延迟</text>
+</svg>
